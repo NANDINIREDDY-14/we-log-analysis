@@ -1,0 +1,8 @@
+Rule 1: Detect SQL Injection
+Condition: request contains SELECT or OR 1=1
+
+Rule 2: Detect XSS Attack
+Condition: request contains <script>
+
+Rule 3: Detect Brute Force
+Condition: multiple admin login attempts
